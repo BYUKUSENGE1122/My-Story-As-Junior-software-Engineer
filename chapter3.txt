@@ -1,0 +1,7 @@
+Every developer you admire today once stared at a blank screen, completely unsure of what to type first.
+
+Starting a coding journey feels intimidating because you are looking at a massive mountain from the very bottom. You see experienced developers building complex apps, speaking in technical jargon, and solving problems effortlessly—and it is easy to convince yourself that you are already too far behind to catch up.
+
+Here is the truth nobody tells you at the start: you do not need to be a math genius, and you do not need to have everything figured out before you write your first line of code.
+
+Coding is not about memorizing everything; it is about learning how to solve puzzles one tiny piece at a time. Your first programs will be simple. You will forget semicolons, misspell variable names, and spend an hour fixing a bug that turns out to be a single missing bracket. That frustration does not mean you are failing—it means you are actually learning.

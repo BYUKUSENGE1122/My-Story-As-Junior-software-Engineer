@@ -1,0 +1,5 @@
+My name is Satto, and I started my career paralyzed by red error messages, feeling like an outsider who barely knew how to center a button.
+While everyone else spoke fluently about servers and databases, I spent my nights quietly debugging broken code and learning one small concept at a time.
+Instead of running from the tasks that intimidated me, I chose to treat every failure as a clue rather than a verdict on my talent.
+Slowly, the disconnected pieces of frontend interfaces and backend logic clicked together into a single, clear picture.
+Today, I build entire applications from scratch as a full-stack developer—living proof that persistence beats natural talent every time.

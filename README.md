@@ -5,7 +5,7 @@
 
 ---
 
-# CHAPTER ONE: THE BEGINNING — A DREAM THAT STARTED WITH CURIOSITY
+# CHAPTER ONE: THE BEGINNING 👉 A DREAM THAT STARTED WITH CURIOSITY
 
 Every journey has a beginning. Mine did not begin with knowing how to write complicated code, building professional applications, or understanding how technology works. It began with a dream, curiosity, and a desire to become someone capable of creating something meaningful.
 
@@ -33,7 +33,7 @@ That was the beginning.
 
 ---
 
-# CHAPTER TWO: THE STRUGGLE — LEARNING, FAILING, DEBUGGING, AND STARTING AGAIN
+# CHAPTER TWO: THE STRUGGLE 👉 LEARNING, FAILING, DEBUGGING, AND STARTING AGAIN
 
 The most difficult part of becoming a software engineer was not choosing the programming language. It was learning how to think like an engineer.
 
@@ -89,7 +89,7 @@ It was part of becoming better.
 
 ---
 
-# CHAPTER THREE: THE BECOMING — MORE THAN A STUDENT, A FUTURE SOFTWARE ENGINEER
+# CHAPTER THREE: THE BECOMING 👉 MORE THAN A STUDENT, A FUTURE SOFTWARE ENGINEER
 
 Today, when I look back at where I started, I see a journey that is still developing.
 
